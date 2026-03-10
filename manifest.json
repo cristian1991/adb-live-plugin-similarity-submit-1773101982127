@@ -1,0 +1,24 @@
+{
+  "name": "plugin-live-similarity-submit-1773101982127",
+  "displayName": "High Similarity Submit Test",
+  "version": "1.0.0",
+  "description": "High Similarity Submit Test submit plugin used for live marketplace validator verification.",
+  "type": "feature",
+  "tier": "community",
+  "license": "MIT",
+  "generator": "./generator.js",
+  "portability": {
+    "status": "portable",
+    "frameworksSupported": [
+      "next"
+    ],
+    "adapters": [
+      "scaffold"
+    ],
+    "adapterConstraints": {
+      "next": {
+        "scaffold": "full"
+      }
+    }
+  }
+}
